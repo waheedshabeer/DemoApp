@@ -18,4 +18,4 @@ module.exports = async function (env, argv) {
 
   // Finally return the new config for the CLI to use.
   return config
-}
+};
