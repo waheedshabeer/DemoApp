@@ -51,4 +51,4 @@ if (isExpo) {
   })()
 }
 
-module.exports = metroConfig
+module.exports = metroConfig;
